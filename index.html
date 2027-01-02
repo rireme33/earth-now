@@ -1,7 +1,7 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="世界の朝焼け、夕焼け、昼景色、夜景を追いかける自動選局テレビ。"><title>Earth Now — 世界の今を見つける</title>
 <style>
 :root{color-scheme:dark;--bg:#080f16;--surface:#121e28;--line:#263946;--soft:#9aafbc;--text:#edf6f6;--gold:#ffd38a;--mint:#a8dfc3}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,sans-serif}a{color:inherit}button,select{font:inherit}button{cursor:pointer;color:inherit;touch-action:manipulation}header{border-bottom:1px solid var(--line)}.top{max-width:1400px;margin:auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:22px;font-weight:850;letter-spacing:-.07em}.brand span{color:var(--gold)}.now{font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums;text-align:right}.now b{color:var(--mint);font-size:14px}.shell{max-width:1400px;margin:auto;padding:25px 28px 50px}.heading{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin:0 0 18px}.heading h1{font-size:clamp(29px,4.7vw,49px);font-weight:800;line-height:1.16;letter-spacing:-.06em;margin:0 0 7px}.heading p{font-size:15px;color:var(--soft);margin:0}.segment{display:flex;gap:4px;background:#121e28;border:1px solid var(--line);border-radius:10px;padding:4px}.segment button{border:0;background:transparent;border-radius:7px;padding:8px 14px;font-size:14px;white-space:nowrap}.segment .active{background:var(--gold);color:#2c2014;font-weight:750}.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(340px,1fr);gap:15px}.panel{min-width:0;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}.layout>section:first-child{display:flex;flex-direction:column}.globe-area{position:relative;flex:1;min-height:465px;min-width:0;background:radial-gradient(ellipse at 50% 46%,#244250 0,#0d1b26 48%,#080f17 95%);overflow:hidden}#globe{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:none;cursor:grab}#globe:active{cursor:grabbing}.maptop{position:absolute;z-index:2;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:7px;pointer-events:none}.maptop button{pointer-events:auto}.legend{background:#0b1621df;border:1px solid #304553;border-radius:8px;padding:7px 10px;display:flex;gap:10px;color:#aebfcb;font-size:12px}.legend i{display:inline-block;width:8px;height:8px;border-radius:100%;margin-right:3px}.globe-foot{color:var(--soft);font-size:13px;padding:11px 16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:6px}.btn{background:#1d303e;border:1px solid #39515f;border-radius:8px;min-height:38px;padding:8px 12px;font-size:14px;font-weight:650}.btn:hover{background:#2b4553}.primary{background:var(--gold);border-color:var(--gold);color:#2e2112}.primary:hover{background:#ffe5ba}.view{display:flex;flex-direction:column}.view-head{padding:17px 20px 12px;display:flex;justify-content:space-between;gap:10px;align-items:start}.location{font-size:24px;line-height:1.2;margin:6px 0 2px;letter-spacing:-.035em}.country{font-size:13px;color:var(--soft)}.badge{color:var(--gold);font-size:13px;font-weight:750}.count{font-size:26px;letter-spacing:-1px;font-variant-numeric:tabular-nums;font-weight:500;line-height:1.2;color:var(--gold);text-align:right}.count-sub{font-size:12px;color:var(--soft);text-align:right}.video{position:relative;background:radial-gradient(ellipse at 50% 100%,#4a3b3a,#18232f 48%,#0d1824);aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden;margin:0 18px;border:1px solid #314451;border-radius:9px}.video::before{content:"";position:absolute;width:66%;aspect-ratio:1;background:radial-gradient(circle,#ffc98318 0,#ffc98309 40%,transparent 72%);top:45%;left:17%;pointer-events:none}.video .webcam{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#071019}.video .image-controls{position:absolute;bottom:8px;right:8px;left:8px;display:flex;justify-content:space-between;align-items:center;gap:5px;z-index:2}.video .image-controls span{background:#0a121bd9;padding:4px 7px;border-radius:5px;font-size:12px}.video iframe{width:100%;height:100%;border:0;position:absolute;inset:0;background:#000}.video-in{position:relative;z-index:1;padding:18px;text-align:center}.video-in p{color:var(--soft);font-size:13px;margin:9px 0}.video-in strong{font-size:17px}.watch-actions{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0 0}.watch-actions a{text-decoration:none;text-align:center;flex:1}.detail{padding:14px 20px 18px;display:flex;flex-direction:column;flex:1}.source{color:var(--soft);font-size:12px;margin-top:auto}.desc{font-size:14px;color:#c3d1d8;margin:0 0 12px}.stats{display:grid;grid-template-columns:1fr 1fr 1fr;gap:7px;margin:3px 0 12px}.stat{border:1px solid var(--line);padding:9px;border-radius:8px;min-width:0}.stat span{display:block;color:var(--soft);font-size:12px}.stat b{font-size:16px;font-variant-numeric:tabular-nums}.list-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:21px 0 10px}.list-heading h2{font-size:19px;letter-spacing:-.025em;margin:0}.muted{font-size:13px;color:var(--soft)}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}.camera{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 13px;text-align:left;min-height:103px;display:block}.camera:hover,.camera.selected{border-color:var(--gold)}.camera .when{color:var(--gold);font-size:13px;font-weight:650}.camera b{display:block;font-size:16px;margin:4px 0 3px;line-height:1.25}.camera small{display:block;color:var(--soft);font-size:12px}.camera .kind{margin-top:5px;color:#b8cad3;font-size:11px}.notice{color:var(--soft);font-size:13px;margin:15px 0 0}.footer{color:var(--soft);font-size:12px;margin-top:19px;border-top:1px solid var(--line);padding-top:15px}.sim{display:flex;flex-wrap:wrap;align-items:center;gap:7px}.sim input{width:130px;accent-color:var(--gold)}.sim label{font-size:13px;color:var(--soft)}[hidden]{display:none!important}button:focus-visible,a:focus-visible,canvas:focus-visible{outline:2px solid var(--gold);outline-offset:2px}@media(max-width:900px){.layout{grid-template-columns:1fr}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.globe-area{min-height:400px}.video{max-height:380px}.view-head{padding-top:14px}}@media(max-width:560px){.top{padding:13px}.shell{padding:19px 12px 35px}.heading{gap:12px}.heading p{font-size:14px}.segment{width:100%}.segment button{flex:1;padding:7px 5px}.layout{gap:10px}.globe-area{min-height:330px}.maptop{left:8px;right:8px;top:8px}.legend{font-size:11px;gap:6px;padding:6px}.btn{font-size:13px}.view-head,.detail{padding-left:13px;padding-right:13px}.video{margin:0 13px}.count{font-size:23px}.location{font-size:22px}.cards{grid-template-columns:1fr 1fr}.camera{padding:10px}.camera b{font-size:14px}.globe-foot{font-size:11px}.now{font-size:11px}.list-heading{flex-wrap:wrap}}
-.tv-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;border:1px solid var(--line);background:var(--surface);padding:12px;border-radius:12px;margin-bottom:16px}.tv-controls .segment{flex:1;min-width:0;flex-wrap:wrap}.tv-controls .segment button{flex:1 0 auto}.tv-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tv-actions label,.tv-status{font-size:13px;color:var(--soft)}.tv-actions select{background:#1d303e;border:1px solid #39515f;border-radius:8px;color:var(--text);padding:8px}.tv-status{flex:1 1 100%;min-height:20px}.tv-controls progress{width:100%;height:5px;border:0;accent-color:var(--gold);background:var(--line);border-radius:4px;overflow:hidden}.tv-controls progress::-webkit-progress-bar{background:var(--line)}.tv-controls progress::-webkit-progress-value{background:var(--gold)}.camera .kind{display:block}.camera:not(.eligible){opacity:.78}.camera.selected{opacity:1}.player-note{font-size:12px;color:var(--soft);margin:7px 18px 0}@media(max-width:560px){.tv-controls{padding:8px;gap:8px}.tv-controls .segment{flex-basis:100%}.tv-controls .segment button{flex:1 1 30%}.tv-actions{width:100%;justify-content:space-between}.tv-actions button{flex:1}.player-note{margin-left:13px;margin-right:13px}}.watch-actions button:first-child{flex:1}.source a{color:var(--soft);text-decoration:underline;text-underline-offset:3px}.player-note{min-height:20px}.tv-actions select{max-width:150px}</style></head><body><header><div class="top"><div class="brand">earth<span>now.</span></div><div class="now"><b id="modeLabel">リアルタイム</b><br><span id="utc"></span></div></div></header><main class="shell"><div class="heading"><div><h1>地球の今を、旅しよう。</h1><p>世界の光を追いかけ、空や海の景色を自動で巡る。</p></div></div><section class="tv-controls" aria-label="テレビの選局設定"><div class="segment" id="filters" aria-label="番組モード"><button data-filter="both" class="active" aria-pressed="true">朝と夕方</button><button data-filter="rise" aria-pressed="false">朝焼け</button><button data-filter="set" aria-pressed="false">夕焼け</button><button data-filter="day" aria-pressed="false">昼景色</button><button data-filter="night" aria-pressed="false">夜景</button><button data-filter="tour" aria-pressed="false">世界旅行</button></div><div class="tv-actions"><label for="sourceMode">映像</label><select id="sourceMode"><option value="direct" selected>公式直配信</option><option value="all">全候補（試験）</option></select><label for="dwell">切替間隔</label><select id="dwell"><option value="30">30秒</option><option value="60" selected>1分</option><option value="120">2分</option></select><button class="btn primary" id="autoplay" aria-pressed="false">▶ 自動巡回を開始</button></div><div class="tv-status" id="tvStatus" >手動選局中</div><progress id="tvProgress" value="0" max="60" aria-label="次の選局までの進行状況"></progress></section>
+.tv-controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;border:1px solid var(--line);background:var(--surface);padding:12px;border-radius:12px;margin-bottom:16px}.tv-controls .segment{flex:1;min-width:0;flex-wrap:wrap}.tv-controls .segment button{flex:1 0 auto}.tv-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tv-actions label,.tv-status{font-size:13px;color:var(--soft)}.tv-actions select{background:#1d303e;border:1px solid #39515f;border-radius:8px;color:var(--text);padding:8px}.tv-status{flex:1 1 100%;min-height:20px}.tv-controls progress{width:100%;height:5px;border:0;accent-color:var(--gold);background:var(--line);border-radius:4px;overflow:hidden}.tv-controls progress::-webkit-progress-bar{background:var(--line)}.tv-controls progress::-webkit-progress-value{background:var(--gold)}.camera .kind{display:block}.camera:not(.eligible){opacity:.78}.camera.selected{opacity:1}.player-note{font-size:12px;color:var(--soft);margin:7px 18px 0}@media(max-width:560px){.tv-controls{padding:8px;gap:8px}.tv-controls .segment{flex-basis:100%}.tv-controls .segment button{flex:1 1 30%}.tv-actions{width:100%;justify-content:space-between}.tv-actions button{flex:1}.player-note{margin-left:13px;margin-right:13px}}.watch-actions button:first-child{flex:1}.source a{color:var(--soft);text-decoration:underline;text-underline-offset:3px}.player-note{min-height:20px}.tv-actions select{max-width:150px}</style></head><body><header><div class="top"><div class="brand">earth<span>now.</span></div><div class="now"><b id="modeLabel">リアルタイム</b><br><span id="utc"></span></div></div></header><main class="shell"><div class="heading"><div><h1>地球の今を、旅しよう。</h1><p>世界の光を追いかけ、空や海の景色を自動で巡る。</p></div></div><section class="tv-controls" aria-label="テレビの選局設定"><div class="segment" id="filters" aria-label="番組モード"><button data-filter="both" class="active" aria-pressed="true">朝と夕方</button><button data-filter="rise" aria-pressed="false">朝焼け</button><button data-filter="set" aria-pressed="false">夕焼け</button><button data-filter="day" aria-pressed="false">昼景色</button><button data-filter="night" aria-pressed="false">夜景</button><button data-filter="tour" aria-pressed="false">世界旅行</button></div><div class="tv-actions"><label for="sourceMode">映像</label><select id="sourceMode"><option value="direct" selected>直配信（確認済み）</option><option value="world">世界版（公式・試験）</option><option value="all">全候補（試験）</option></select><label for="dwell">切替間隔</label><select id="dwell"><option value="30">30秒</option><option value="60" selected>1分</option><option value="120">2分</option></select><button class="btn primary" id="autoplay" aria-pressed="false">▶ 自動巡回を開始</button></div><div class="tv-status" id="tvStatus" >手動選局中</div><progress id="tvProgress" value="0" max="60" aria-label="次の選局までの進行状況"></progress></section>
 <div class="layout"><section class="panel"><div class="globe-area"><div class="maptop"><div class="legend"><span><i style="background:#ffe3a0"></i>日照側</span><span><i style="background:#36516c"></i>夜側</span><span><i style="background:#ffb95f"></i>候補</span></div><button class="btn" id="track">先頭の候補を見る</button></div><canvas id="globe" tabindex="0" aria-label="地球儀。ドラッグか矢印キーで回転。点をクリックすると地点を選択。"></canvas></div><div class="globe-foot"><span>ドラッグで回転 / 光点で選択</span><span id="globeInfo"></span></div></section>
 <section class="panel view"><div class="view-head"><div><div class="badge" id="event"></div><h2 class="location" id="place"></h2><div class="country" id="country"></div></div><div><div class="count" id="count"></div><div class="count-sub" id="countSub"></div></div></div><div class="video" id="player"><div class="video-in"><strong>公開カメラを開く</strong><p>配信元の映像は現在の景色です。</p></div></div><div class="player-note" id="playerStatus" role="status">公式プレイヤーを読み込み中…</div><div class="detail"><div class="stats"><div class="stat"><span>現地時刻</span><b id="local"></b></div><div class="stat"><span>日の出</span><b id="rise"></b></div><div class="stat"><span>日の入り</span><b id="set"></b></div></div><p id="desc" class="desc"></p><div class="source" id="source"></div><div class="watch-actions"><button class="btn" id="retry">▶ サイト内で再生・再試行</button><button class="btn primary" id="next">次の候補</button></div></div></section></div>
 <div class="list-heading"><h2>次に見たい地球の窓 <span class="muted" id="quantity"></span></h2><div class="sim"><label for="future">時間を試す</label><input type="range" id="future" min="0" max="720" step="15" value="0"><span id="futureLabel" class="muted">現在</span><button class="btn" id="now">現在に戻す</button></div></div><div class="cards" id="cams"></div><p class="notice">候補は太陽位置から予測した時間帯です。天候・カメラの向き・配信状態は未取得のため、朝焼けや夕焼けが実際に見える保証はありません。時間を進めても配信映像の時刻は変わりません。</p><footer class="footer">地形：<a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener">Natural Earth</a>（パブリックドメイン） · 太陽位置：<a href="https://gml.noaa.gov/grad/solcalc/solareqns.PDF" target="_blank" rel="noopener">NOAAの近似式</a> · 映像は各配信元に帰属。公式埋め込み：<a href="https://portofcams.com/embed/" target="_blank" rel="noopener">Port of Cams</a>。追加候補データ：<a href="https://github.com/famelack/famelack-data" target="_blank" rel="noopener">Famelack Data（MIT）</a>。配信の稼働状況は変動します。再生できない場合は配信元または次の候補へ。</footer></main>
@@ -20,7 +20,8 @@ const places=[
     "embed": "https://portofcams.com/embed/hope-alaska/",
     "url": "https://portofcams.com/cameras/hope-alaska/",
     "desc": "Port of Cams自身のカメラ。公式埋め込みプレイヤーで配信します。",
-    "credit": "Hope, Alaska live camera"
+    "credit": "Hope, Alaska live camera",
+    "own": true
   },
   {
     "id": "poc-waikiki",
@@ -34,7 +35,83 @@ const places=[
     "embed": "https://portofcams.com/embed/east-lewers-st/",
     "url": "https://portofcams.com/cameras/east-lewers-st/",
     "desc": "Port of Cams自身のカメラ。公式埋め込みプレイヤーで配信します。",
-    "credit": "Lewers Street, Waikiki live camera"
+    "credit": "Lewers Street, Waikiki live camera",
+    "own": true
+  },
+  {
+    "id": "poc-mt-fuji",
+    "name": "富士山・富士吉田",
+    "country": "日本",
+    "lat": 35.49,
+    "lon": 138.81,
+    "tz": "Asia/Tokyo",
+    "kind": "山・自然",
+    "source": "Port of Cams",
+    "embed": "https://portofcams.com/embed/mt-fuji/",
+    "url": "https://portofcams.com/cameras/mt-fuji/",
+    "format": "video",
+    "desc": "提供元の公式埋め込み動画候補。実際の再生・稼働は未確認です。",
+    "credit": "Mount Fuji — Live 24/7 live camera"
+  },
+  {
+    "id": "poc-windy-1484444428",
+    "name": "白川郷",
+    "country": "日本",
+    "lat": 36.26,
+    "lon": 136.91,
+    "tz": "Asia/Tokyo",
+    "kind": "山・集落",
+    "source": "Port of Cams",
+    "embed": "https://portofcams.com/embed/windy-1484444428/",
+    "url": "https://portofcams.com/cameras/windy-1484444428/",
+    "format": "image",
+    "desc": "提供元の更新画像候補。動画ではありません。更新間隔・表示状態は提供元に依存します。",
+    "credit": "Shirakawa-go live camera"
+  },
+  {
+    "id": "poc-tromso-harbour-cam",
+    "name": "トロムソ港",
+    "country": "ノルウェー",
+    "lat": 69.65,
+    "lon": 18.96,
+    "tz": "Europe/Oslo",
+    "kind": "都市・海",
+    "source": "Port of Cams",
+    "embed": "https://portofcams.com/embed/tromso-harbour-cam/",
+    "url": "https://portofcams.com/cameras/tromso-harbour-cam/",
+    "format": "video",
+    "desc": "提供元の公式埋め込み動画候補。実際の再生・稼働は未確認です。",
+    "credit": "Tromsø Harbour Live live camera"
+  },
+  {
+    "id": "poc-venice-canal",
+    "name": "ヴェネツィア・大運河",
+    "country": "イタリア",
+    "lat": 45.44,
+    "lon": 12.33,
+    "tz": "Europe/Rome",
+    "kind": "都市・運河",
+    "source": "Port of Cams",
+    "embed": "https://portofcams.com/embed/venice-canal/",
+    "url": "https://portofcams.com/cameras/venice-canal/",
+    "format": "video",
+    "desc": "提供元の公式埋め込み動画候補。実際の再生・稼働は未確認です。",
+    "credit": "Venice Grand Canal — Live 4K live camera"
+  },
+  {
+    "id": "poc-windy-1572407376",
+    "name": "ミルフォード・サウンド",
+    "country": "ニュージーランド",
+    "lat": -44.672,
+    "lon": 167.926,
+    "tz": "Pacific/Auckland",
+    "kind": "山・海",
+    "source": "Port of Cams",
+    "embed": "https://portofcams.com/embed/windy-1572407376/",
+    "url": "https://portofcams.com/cameras/windy-1572407376/",
+    "format": "image",
+    "desc": "提供元の更新画像候補。動画ではありません。更新間隔・表示状態は提供元に依存します。",
+    "credit": "Milford Sound live camera"
   },
   {
     "id": "cam-0",
@@ -195,7 +272,7 @@ function solarEvents(p,anchor){const base=Date.UTC(anchor.getUTCFullYear(),ancho
 function eventFor(p,d,f=filter){const events=solarEvents(p,d).filter(e=>f==='both'||e.type===f).map(e=>({...e,minutes:(e.at-+d)/60000})).filter(e=>e.minutes>=-30);return events.sort((a,b)=>Math.abs(a.minutes)-Math.abs(b.minutes))[0]||null}
 function sunAltitude(p,d){const s=solar(d),lat=p.lat*RAD;return Math.asin(clamp(Math.sin(lat)*Math.sin(s.decl)+Math.cos(lat)*Math.cos(s.decl)*Math.cos((p.lon-s.lon)*RAD),-1,1))*DEG}
 const modeNames={both:'朝と夕方',rise:'朝焼け',set:'夕焼け',day:'昼景色',night:'夜景',tour:'世界旅行'};
-function rank(d,f=filter){const rows=places.filter(p=>sourceMode==='all'||p.embed).map(p=>{let event=eventFor(p,d,['rise','set'].includes(f)?f:'both'),alt=sunAltitude(p,d),near=event&&Math.abs(event.minutes)<=60,city=/都市/.test(p.kind);let eligible,score,label;
+function rank(d,f=filter){const rows=places.filter(p=>sourceMode==='all'||(sourceMode==='world'?!!p.embed:!!p.own)).map(p=>{let event=eventFor(p,d,['rise','set'].includes(f)?f:'both'),alt=sunAltitude(p,d),near=event&&Math.abs(event.minutes)<=60,city=/都市/.test(p.kind);let eligible,score,label;
 if(f==='day'){eligible=alt>=5;score=-alt;label=eligible?'日中の候補':alt>=0?'薄明の候補':'日没後'}
 else if(f==='night'){eligible=alt<=-6;score=(city?-100:0)+alt;label=eligible?(city?'夜景の候補':'暗い時間帯'):alt<5?'薄明の候補':'日中'}
 else if(f==='tour'){eligible=true;score=p.lon;label=alt>=5?'日中':alt<=-6?'夜':'薄明'}
@@ -219,7 +296,7 @@ function cancelPlayerTimer(){if(playerTimer!==null){clearTimeout(playerTimer);pl
 function playerFailed(epoch,p,reason){if(epoch!==playerEpoch)return;cancelPlayerTimer();failed.add(p.id);showPlayerStatus(reason+'。再試行するか次の候補へ。');if(auto){const pool=rank(date()).filter(r=>!failed.has(r.p.id));if(!pool.length){setAuto(false);showPlayerStatus('再生できる候補がありません。自動巡回を停止しました。')}else{const next=chooseNext(pool,p,seen);select(next)}}}
 function waitPlayback(epoch,p){cancelPlayerTimer();playerTimer=setTimeout(()=>playerFailed(epoch,p,'再生開始を確認できませんでした'),25000)}
 function renderPlayer(){const p=selected,root=$('#player'),epoch=++playerEpoch;cancelPlayerTimer();if(ytPlayer){try{ytPlayer.destroy()}catch{}ytPlayer=null}root.replaceChildren();const frame=document.createElement('iframe');frame.id='earth-player-'+epoch;frame.title=p.name+'の配信元プレイヤー';frame.referrerPolicy='strict-origin-when-cross-origin';frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;
-if(p.embed){frame.src=p.embed;showPlayerStatus('公式埋め込みプレイヤー · 稼働状況は配信元で変動します。');root.append(frame);playingId=p.id;return}
+if(p.embed){frame.src=p.embed;showPlayerStatus(p.own?'公式直配信 · 稼働状況は配信元で変動します。':p.format==='image'?'更新画像（試験） · 動画ではありません。':'公式動画（試験） · 再生できない場合は次の候補へ。');root.append(frame);playingId=p.id;return}
 frame.src='https://www.youtube-nocookie.com/embed/'+p.video+'?enablejsapi=1&origin='+encodeURIComponent(location.origin)+'&autoplay=1&mute=1&rel=0&playsinline=1';root.append(frame);playingId=p.id;showPlayerStatus('試験配信を読み込み中…');waitPlayback(epoch,p);
 getYT().then(YT=>{if(epoch!==playerEpoch)return;ytPlayer=new YT.Player(frame,{events:{
 onReady:e=>{if(epoch!==playerEpoch)return;e.target.mute();e.target.playVideo()},
@@ -229,7 +306,7 @@ onAutoplayBlocked:()=>{if(epoch!==playerEpoch)return;cancelPlayerTimer();showPla
 }})}).catch(()=>{if(epoch!==playerEpoch)return;showPlayerStatus('再生状態を確認できません。プレイヤー内の再生ボタンも試せます。')})}
 function renderCredit(p){const root=$('#source');root.replaceChildren();const camera=document.createElement('a');camera.href=p.url;camera.target='_blank';camera.rel='nofollow noopener noreferrer';camera.textContent=p.credit||'配信元情報';root.append(camera);if(p.embed){const label=document.createElement('span');label.textContent=' via ';const provider=document.createElement('a');provider.href='https://portofcams.com/';provider.target='_blank';provider.rel='nofollow noopener noreferrer';provider.textContent='Port of Cams';root.append(label,provider)}}
 function select(p,rotate=true){if(!p)return;if(selected!==p){selected=p;renderPlayer()}seen.add(p.id);if(auto)deadline=Date.now()+dwell*1000;if(rotate){viewLon=p.lon;viewLat=clamp(p.lat*.58,-75,75)}update(false)}
-function renderCards(){const root=$('#cams');root.replaceChildren();for(const info of ranked){const p=info.p,b=document.createElement('button');b.className='camera'+(p===selected?' selected':'')+(info.eligible?' eligible':'');b.setAttribute('aria-pressed',String(p===selected));const when=document.createElement('span');when.className='when';when.textContent=info.label;const title=document.createElement('b');title.textContent=p.name;const country=document.createElement('small');country.textContent=p.country;const kind=document.createElement('span');kind.className='kind';kind.textContent=p.kind+' · '+(p.embed?'公式直配信':failed.has(p.id)?'再生エラーを検知':'YouTube試験');b.append(when,title,country,kind);b.onclick=()=>select(p);root.append(b)}}
+function renderCards(){const root=$('#cams');root.replaceChildren();for(const info of ranked){const p=info.p,b=document.createElement('button');b.className='camera'+(p===selected?' selected':'')+(info.eligible?' eligible':'');b.setAttribute('aria-pressed',String(p===selected));const when=document.createElement('span');when.className='when';when.textContent=info.label;const title=document.createElement('b');title.textContent=p.name;const country=document.createElement('small');country.textContent=p.country;const kind=document.createElement('span');kind.className='kind';kind.textContent=p.kind+' · '+(p.own?'直配信（確認済み）':p.embed?(p.format==='image'?'更新画像・試験':'公式動画・試験'):failed.has(p.id)?'再生エラーを検知':'YouTube試験');b.append(when,title,country,kind);b.onclick=()=>select(p);root.append(b)}}
 function update(reorder=true){const d=date();if(reorder||!ranked.length)ranked=rank(d);if(!selected){selected=ranked[0].p;seen.add(selected.id);viewLon=selected.lon;viewLat=selected.lat*.58;renderPlayer()}const row=ranked.find(x=>x.p===selected)||rank(d).find(x=>x.p===selected),e=row.event,m=e?Math.round(e.minutes):null,isSun=['both','rise','set'].includes(filter);$('#utc').textContent=d.toISOString().slice(0,16).replace('T',' ')+' UTC';$('#modeLabel').textContent=offset?'時間シミュレーション':auto?'自動巡回中':'リアルタイム';$('#futureLabel').textContent=offset?'+'+offset+'分':'現在';$('#globeInfo').textContent=ranked.filter(x=>x.eligible).length+'地点が'+(isSun?'前後1時間以内':'対象時間帯');$('#quantity').textContent=ranked.length+'地点';$('#place').textContent=selected.name;$('#country').textContent=selected.country;$('#event').textContent=isSun?(e?(e.type==='rise'?'日の出候補':'日の入り候補'):'日の出・日の入りの予測なし'):row.label;$('#count').textContent=isSun?(m===null?'—':Math.abs(m)>=60?Math.floor(Math.abs(m)/60)+'h '+Math.abs(m)%60+'m':Math.abs(m)+'分'):fmt(d,selected.tz);$('#countSub').textContent=isSun?(m===null?'極夜・白夜など':m<0?'予測時刻から経過':'予測時刻まで'):'現地'+(offset?'予測':'現在')+'時刻';$('#local').textContent=fmt(d,selected.tz);$('#rise').textContent=todayEvent(selected,d,'rise');$('#set').textContent=todayEvent(selected,d,'set');$('#desc').textContent=selected.desc;renderCredit(selected);renderCards();schedule();tvStatus()}
 function tvStatus(){const count=ranked.filter(x=>x.eligible).length;const left=auto?Math.max(0,Math.ceil((deadline-Date.now())/1000)):0;let message=modeNames[filter]+' · '+count+'件の時間帯一致候補';if(!count)message+='（最も近い候補を表示）';if(offset)message+=' · シミュレーション中（自動巡回停止）';else if(auto)message+=' · 次の選局まで '+left+'秒';else message+=' · 手動選局中';const el=$('#tvStatus');if(el.textContent!==message)el.textContent=message;const p=$('#tvProgress');p.max=dwell;p.value=auto?Math.max(0,dwell-left):0;$('#autoplay').textContent=auto?'Ⅱ 自動巡回を停止':'▶ 自動巡回を開始';$('#autoplay').setAttribute('aria-pressed',String(auto))}
 function setAuto(on){auto=!!on&&!offset;deadline=Date.now()+dwell*1000;if(auto){failed.clear();seen.clear();if(selected)seen.add(selected.id)}update()}
